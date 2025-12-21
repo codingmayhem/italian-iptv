@@ -1,0 +1,52 @@
+#EXTM3U
+
+#EXTINF:1 tvg-id="rai-1" tvg-name="Rai 1" tvg-shift="" tvg-logo="https://i.imgur.com/bb72vqh.jpeg", Rai 1
+https://viamotionhsi.netplus.ch/live/eds/rai1/browser-HLS8/rai1.m3u8
+
+#EXTINF:1 tvg-id="rai-2" tvg-name="Rai 2" tvg-shift="" tvg-logo="https://i.imgur.com/jX95Qod.jpeg", Rai 2
+https://viamotionhsi.netplus.ch/live/eds/rai2/browser-HLS8/rai2.m3u8
+
+#EXTINF:1 tvg-id="rai-3" tvg-name="Rai 3" tvg-shift="" tvg-logo="https://i.imgur.com/fgAh9if.jpeg", Rai 3
+https://viamotionhsi.netplus.ch/live/eds/rai3/browser-HLS8/rai3.m3u8
+
+#EXTINF:1 tvg-id="rai-4" tvg-name="Rai 4" tvg-shift="" tvg-logo="https://i.imgur.com/NryLzhA.jpeg", Rai 4
+https://raiquattro1-dash-live.akamaized.net/dash/live/663977/raiquattro1/manifest.mpd
+
+#EXTINF:1 tvg-id="rete-4" tvg-name="Rete 4" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Rete_4_2018.svg/1024px-Rete_4_2018.svg.png", Rete 4
+https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
+
+#EXTINF:1 tvg-id="canale-5" tvg-name="Canale 5" tvg-shift="" tvg-logo="https://www.sorrisi.com/guidatv/bundles/tvscnewsite/css/images/loghi/canale-5_c.png", Canale 5
+https://viamotionhsi.netplus.ch/live/eds/canale5/browser-HLS8/canale5.m3u8
+
+#EXTINF:1 tvg-id="italia-1" tvg-name="Italia 1" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e2/Italia_1.svg/1024px-Italia_1.svg.png", Italia 1
+https://viamotionhsi.netplus.ch/live/eds/italia1/browser-HLS8/italia1.m3u8
+
+#EXTINF:1 tvg-id="la7" tvg-name="LA7" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/1280px-LA7_-_Logo_2011.svg.png", LA7
+https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
+
+#EXTINF:1 tvg-id="rai-premium" tvg-name="Rai Premium" tvg-shift="" tvg-logo="https://www.sorrisi.com/guidatv/bundles/tvscnewsite/css/images/loghi/rai-premium_c.png", Rai Premium
+https://raipremium1-dash-live.akamaized.net/dash/live/663979/raipremium1/manifest.mpd
+
+#EXTINF:1 tvg-id="rai-4k" tvg-name="Rai 4K" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Rai_4K_-_Logo_2016.svg/1920px-Rai_4K_-_Logo_2016.svg.png", Rai 4K
+https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10/playlist.m3u8
+
+#EXTINF:1 tvg-id="rai-news" tvg-name="Rai News" tvg-shift="" tvg-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/05/eb/3105eb24-a953-7bb9-876d-0fcfb0a19055/AppIcon-0-0-1x_U007epad-0-10-0-0-85-220.png/1200x630wa.png", Rai News
+https://streamcdnb2-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8
+
+#EXTINF:1 tvg-id="rai-sport" tvg-name="Rai Sport" tvg-shift="" tvg-logo="https://www.sorrisi.com/guidatv/bundles/tvscnewsite/css/images/loghi/rai-sport_c.png", Rai Sport
+https://viamotionhsi.netplus.ch/live/eds/raisport1/browser-HLS8/raisport1.m3u8
+
+#EXTINF:1 tvg-id="topcrime" tvg-name="Top Crime" tvg-shift="" tvg-logo="https://www.sorrisi.com/guidatv/bundles/tvscnewsite/css/images/loghi/top-crime_c.png", Top Crime
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
+
+#EXTINF:1 tvg-id="mediaset-extra" tvg-name="Mediaset Extra" tvg-shift="" tvg-logo="https://www.sorrisi.com/guidatv/bundles/tvscnewsite/css/images/loghi/mediaset-extra_c.png", Mediaset Extra
+https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
+
+#EXTINF:1 tvg-id="focus" tvg-name="Focus" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/Focus_channel.png", Focus
+https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8
+
+#EXTINF:1 tvg-id="boing" tvg-name="Boing" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Logo_Boing.png", Boing
+https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8
+
+#EXTINF:1 tvg-id="cartoonito" tvg-name="Cartoonito" tvg-shift="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/1920px-Cartoonito_-_Logo_2021.svg.png", Cartoonito
+https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8
